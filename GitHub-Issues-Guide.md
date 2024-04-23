@@ -120,7 +120,7 @@ In this example, the chore issue focuses on setting up the project README file a
 
 * **Definition of Done:** Specifies the criteria that must be met for the chore to be considered complete, such as the README file being created with all necessary sections, badges being integrated and displayed, proper configuration and linking of badge services, and the README providing a clear and comprehensive overview of the project.
 
-### Bugs
+## Bugs
 * Describe the issue or unexpected behavior.
 * Provide steps to reproduce the bug.
 * Include any relevant error messages or screenshots.
